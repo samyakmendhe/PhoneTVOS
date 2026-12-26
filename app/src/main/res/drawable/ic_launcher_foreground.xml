@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer TV frame -->
+    <path
+        android:fillColor="#E8EEFF"
+        android:pathData="M24,30h60c3.3,0 6,2.7 6,6v32c0,3.3 -2.7,6 -6,6H24c-3.3,0 -6,-2.7 -6,-6V36c0,-3.3 2.7,-6 6,-6z" />
+    <!-- TV inner screen -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M26,36h56c1.1,0 2,0.9 2,2v28c0,1.1 -0.9,2 -2,2H26c-1.1,0 -2,-0.9 -2,-2V38c0,-1.1 0.9,-2 2,-2z" />
+    <!-- Play triangle accent -->
+    <path
+        android:fillColor="#60A5FA"
+        android:pathData="M48,43l16,9l-16,9z" />
+    <!-- TV stand -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M44,78h20v4H44z" />
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M51,74h6v4h-6z" />
+</vector>
